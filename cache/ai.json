@@ -492,6 +492,31 @@
    }
   ]
  },
+ "ex-27d7835c50": {
+  "at": "2026-12-01T07:24:21.112Z",
+  "events": [
+   {
+    "title": "Selský práh – premiéra",
+    "date": "2027-02-20",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "Společenský dům U Pernických",
+    "organizer": "Divadelní soubor CHAOS",
+    "summary": "Premiéra divadelního dramatu Selský práh v nové režii Iva Oravy se koná ve Valašské Bystřici v Společenském domě U Pernických.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "premiéra",
+     "selský práh"
+    ],
+    "image": 1,
+    "quote": "Premiéra: sobota 20. února 2027, Společenský dům U Pernických."
+   }
+  ]
+ },
  "ex-29ff9a8cc9": {
   "at": "2026-11-14T07:41:11.557Z",
   "events": [
@@ -1832,6 +1857,10 @@
    }
   ]
  },
+ "ex-a2ed995877": {
+  "at": "2026-12-01T07:24:21.613Z",
+  "events": []
+ },
  "ex-a69c36ccc4": {
   "at": "2026-11-23T06:13:47.453Z",
   "events": [
@@ -1859,6 +1888,10 @@
  },
  "ex-a776d832c6": {
   "at": "2026-11-18T06:14:49.551Z",
+  "events": []
+ },
+ "ex-ac2d8fb5c3": {
+  "at": "2026-12-01T07:24:24.802Z",
   "events": []
  },
  "ex-acf1dbaa39": {
@@ -2085,6 +2118,10 @@
     "quote": "PREMIÉRU 20. ÚNORA 2027"
    }
   ]
+ },
+ "ex-b65d022063": {
+  "at": "2026-12-01T07:24:22.254Z",
+  "events": []
  },
  "ex-babc29f85d": {
   "at": "2026-11-30T06:23:13.663Z",
@@ -2948,6 +2985,30 @@
    }
   ]
  },
+ "ex-ec65828e41": {
+  "at": "2026-12-01T07:24:19.557Z",
+  "events": [
+   {
+    "title": "Premiéra",
+    "date": "2027-02-20",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Divadelní soubor CHAOS",
+    "summary": "Divadelní soubor CHAOS uvádí premiéru nového představení po čtyřech letech omlazení souboru.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "premiéra",
+     "divadlo"
+    ],
+    "image": 1,
+    "quote": "PREMIÉRU 20. ÚNORA 2027"
+   }
+  ]
+ },
  "ex-ec80b5084a": {
   "at": "2026-11-20T06:14:59.926Z",
   "events": []
@@ -3315,6 +3376,31 @@
     ],
     "image": null,
     "quote": "Prošli okresním kolem 26. 2. 2026 ve Vsetíně."
+   }
+  ]
+ },
+ "ex-f8e5e98d35": {
+  "at": "2026-12-01T07:24:24.044Z",
+  "events": [
+   {
+    "title": "Divadelní scénky – CHAOSácký kabaret",
+    "date": "2026-03-07",
+    "endDate": "2026-03-08",
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Divadelní scénky souboru CHAOS se představí ve Valašské Bystřici v sobotu 7. a neděli 8. března 2026 v rámci CHAOSáckého kabaretu.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "kabaret",
+     "chaos",
+     "divadlo"
+    ],
+    "image": 1,
+    "quote": "Divadelní scénky budou ve Valašské Bystřici k vidění v sobotu 7. a neděli 8. března 2026"
    }
   ]
  },

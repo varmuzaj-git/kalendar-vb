@@ -3583,6 +3583,28 @@
   },
   {
    "organizers": [
+    "zus"
+   ],
+   "id": "pernicti-621f65a1f9",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Generálka Zuš",
+   "start": "2026-12-11T13:00",
+   "end": "2026-12-11T16:00",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": false,
+   "categories": [
+    "kultura"
+   ],
+   "tags": [
+    "koncert"
+   ]
+  },
+  {
+   "organizers": [
     "chaos"
    ],
    "id": "pernicti-e297353071",
@@ -4060,6 +4082,27 @@
   },
   {
    "organizers": [],
+   "id": "pernicti-1ae61a7e90",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Cvičení - seniorky",
+   "start": "2027-01-05T15:30",
+   "end": "2027-01-05T16:30",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport",
+    "seniori"
+   ],
+   "tags": [
+    "cvičení"
+   ]
+  },
+  {
+   "organizers": [],
    "id": "pernicti-a48d9cc3f1",
    "source": "pernicti",
    "sources": [
@@ -4075,6 +4118,26 @@
     "ostatni"
    ],
    "tags": []
+  },
+  {
+   "organizers": [],
+   "id": "pernicti-c80ced123d",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Kondiční cvičení",
+   "start": "2027-01-05T17:00",
+   "end": "2027-01-05T18:00",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "tags": [
+    "cvičení"
+   ]
   },
   {
    "organizers": [
@@ -4099,6 +4162,47 @@
    ]
   },
   {
+   "organizers": [],
+   "id": "pernicti-04c234b5e9",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Cvičení - seniorky",
+   "start": "2027-01-12T15:30",
+   "end": "2027-01-12T16:30",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport",
+    "seniori"
+   ],
+   "tags": [
+    "cvičení"
+   ]
+  },
+  {
+   "organizers": [],
+   "id": "pernicti-c24964d701",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Kondiční cvičení",
+   "start": "2027-01-12T17:00",
+   "end": "2027-01-12T18:00",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "tags": [
+    "cvičení"
+   ]
+  },
+  {
    "organizers": [
     "sokol"
    ],
@@ -4118,6 +4222,47 @@
    ],
    "tags": [
     "šachy"
+   ]
+  },
+  {
+   "organizers": [],
+   "id": "pernicti-34dccfd4be",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Cvičení - seniorky",
+   "start": "2027-01-19T15:30",
+   "end": "2027-01-19T16:30",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport",
+    "seniori"
+   ],
+   "tags": [
+    "cvičení"
+   ]
+  },
+  {
+   "organizers": [],
+   "id": "pernicti-16f714597c",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Kondiční cvičení",
+   "start": "2027-01-19T17:00",
+   "end": "2027-01-19T18:00",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "tags": [
+    "cvičení"
    ]
   },
   {
@@ -4165,6 +4310,67 @@
    "tags": [
     "šachy"
    ]
+  },
+  {
+   "organizers": [],
+   "id": "pernicti-2849e1fe57",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Cvičení - seniorky",
+   "start": "2027-01-26T15:30",
+   "end": "2027-01-26T16:30",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport",
+    "seniori"
+   ],
+   "tags": [
+    "cvičení"
+   ]
+  },
+  {
+   "organizers": [],
+   "id": "pernicti-8059392609",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Kondiční cvičení",
+   "start": "2027-01-26T17:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "sport"
+   ],
+   "tags": [
+    "cvičení"
+   ]
+  },
+  {
+   "organizers": [
+    "seniori"
+   ],
+   "id": "pernicti-e1e74d209e",
+   "source": "pernicti",
+   "sources": [
+    "pernicti"
+   ],
+   "title": "Důchodci schůze / klubovna",
+   "start": "2027-01-29T09:30",
+   "end": "2027-01-29T11:00",
+   "allDay": false,
+   "location": "Společenský dům U Pernických",
+   "recurring": true,
+   "categories": [
+    "seniori"
+   ],
+   "tags": []
   },
   {
    "organizers": [
@@ -4258,19 +4464,19 @@
    "organizers": [
     "chaos"
    ],
-   "id": "chaos-3fe72443b8",
+   "id": "chaos-7ab36192de",
    "source": "chaos",
    "sources": [
     "chaos",
     "pernicti",
     "zpravodaj"
    ],
-   "title": "Premiéra divadelního představení",
+   "title": "Premiéra",
    "start": "2027-02-20",
    "end": "2027-02-20",
    "allDay": true,
    "url": "https://divadlochaos.cz/",
-   "description": "Divadelní soubor CHAOS uvádí premiéru nového představení. Akce je určena široké veřejnosti.",
+   "description": "Divadelní soubor CHAOS uvádí premiéru nového představení po čtyřech letech omlazení souboru.",
    "image": "https://divadlochaos.cz/wp-content/uploads/2026/11/plakat_nove_posily_CHAOS-scaled.jpg",
    "recurring": false,
    "categories": [
@@ -4279,12 +4485,12 @@
    "tags": [
     "premiéra",
     "divadlo",
-    "selskýpráh",
+    "selský práh",
     "drama"
    ],
    "location": "Společenský dům U Pernických",
    "altTitles": [
-    "Selský práh",
+    "Selský práh – premiéra",
     "Chaos premiéra",
     "Premiéra Selského prahu"
    ]
