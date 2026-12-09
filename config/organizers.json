@@ -127,8 +127,10 @@
       "id": "zus",
       "name": "ZUŠ",
       "color": "#00838f",
-      "link": null,
-      "sources": [],
+      "link": "https://www.zusroznov.cz/",
+      "sources": [
+        "zus"
+      ],
       "match": [
         "\\bzus\\b"
       ]

@@ -110,6 +110,37 @@
       ]
     },
     {
+      "id": "zus",
+      "name": "ZUŠ Rožnov",
+      "fullName": "Základní umělecká škola Rožnov pod Radhoštěm",
+      "color": "#00838f",
+      "link": "https://www.zusroznov.cz/",
+      "type": "wp-title",
+      "url": "https://www.zusroznov.cz",
+      "priority": 3,
+      "categories": [
+        "kultura"
+      ],
+      "options": {
+        "category": 4,
+        "placeInclude": [
+          "pernick",
+          "valassk\\w* bystric"
+        ],
+        "durationMinutes": 90,
+        "sameDayMatch": "\\bzus\\b"
+      },
+      "categoryRules": [
+        {
+          "$comment": "koncerty ZUŠ jsou kultura, i když mají v názvu Vánoce/advent",
+          "title": ".",
+          "remove": [
+            "cirkev"
+          ]
+        }
+      ]
+    },
+    {
       "id": "zpravodaj",
       "name": "Zpravodaj obce",
       "fullName": "Valašskobystřický zpravodaj",

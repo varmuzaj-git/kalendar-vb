@@ -24,6 +24,7 @@ function timesCompatible(a, b) {
 
 export async function mergeDuplicates(events, sources, { ai, mergeRules = [] }) {
   const prio = Object.fromEntries(sources.map((s) => [s.id, s.priority ?? 1]));
+  const sameDay = Object.fromEntries(sources.filter((s) => s.options?.sameDayMatch).map((s) => [s.id, new RegExp(s.options.sameDayMatch)]));
   const byDay = new Map();
   events.forEach((e, i) => {
     if (e.recurring || !e.categories.length) return; // pravidelné akce a svátky neslučujeme
@@ -55,6 +56,9 @@ export async function mergeDuplicates(events, sources, { ai, mergeRules = [] }) 
         if ((A.source === B.source && A.source !== 'zpravodaj') || find(i) === find(j)) continue;
         if (!timesCompatible(A, B)) continue;
         if (similar(A, B)) { union(i, j); continue; }
+        // zdroj s options.sameDayMatch: jiná akce téhož dne, jejíž název odpovídá vzoru, je ta samá (např. „Zuš koncert“ U Pernických = koncert ZUŠ)
+        const sdm = (X, Y) => sameDay[X.source] && sameDay[X.source].test(normalize(Y.title));
+        if (sdm(A, B) || sdm(B, A)) { union(i, j); continue; }
         // AI jen pro páry, kde aspoň jeden pochází z textového zdroje (zpravodaj, weby souborů)
         const textual = ['zpravodaj', 'chaos', 'trojak'];
         if (ai && (textual.includes(A.source) || textual.includes(B.source)) && A.categories.some((c) => B.categories.includes(c))) {
