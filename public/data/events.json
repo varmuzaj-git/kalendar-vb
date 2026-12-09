@@ -38,6 +38,15 @@
    "organizer": true
   },
   {
+   "id": "zus",
+   "name": "ZUŠ Rožnov",
+   "fullName": "Základní umělecká škola Rožnov pod Radhoštěm",
+   "color": "#00838f",
+   "link": "https://www.zusroznov.cz/",
+   "display": "events",
+   "organizer": true
+  },
+  {
    "id": "zpravodaj",
    "name": "Zpravodaj obce",
    "fullName": "Valašskobystřický zpravodaj",
@@ -127,7 +136,7 @@
    "id": "zus",
    "name": "ZUŠ",
    "color": "#00838f",
-   "link": null
+   "link": "https://www.zusroznov.cz/"
   },
   {
    "id": "vcelari",
@@ -3734,22 +3743,29 @@
    "organizers": [
     "zus"
    ],
-   "id": "pernicti-4d62f56cee",
-   "source": "pernicti",
+   "id": "zus-7cf496ed7f",
+   "source": "zus",
    "sources": [
+    "zus",
     "pernicti"
    ],
-   "title": "Zuš koncert",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "allDay": true,
-   "location": "Společenský dům U Pernických",
+   "title": "Na programu Vánoce",
+   "start": "2026-12-17T16:00",
+   "end": "2026-12-17T17:30",
+   "allDay": false,
+   "location": "Společenský dům u Pernických",
+   "url": "https://www.zusroznov.cz/17-12-2026-na-programu-vanoce-1600-spolecensky-dum-u-pernickych/",
+   "image": "https://www.zusroznov.cz/wp-content/uploads/2026/11/Bytrice_adventni_26.png",
    "recurring": false,
    "categories": [
     "kultura"
    ],
    "tags": [
+    "Vánoce",
     "koncert"
+   ],
+   "altTitles": [
+    "Zuš koncert"
    ]
   },
   {
