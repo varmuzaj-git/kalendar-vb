@@ -4480,19 +4480,19 @@
    "organizers": [
     "chaos"
    ],
-   "id": "chaos-3fe72443b8",
+   "id": "chaos-8145e59233",
    "source": "chaos",
    "sources": [
     "chaos",
     "pernicti",
     "zpravodaj"
    ],
-   "title": "Premiéra divadelního představení",
+   "title": "Premiéra nového představení",
    "start": "2027-02-20",
    "end": "2027-02-20",
    "allDay": true,
    "url": "https://divadlochaos.cz/",
-   "description": "Divadelní soubor CHAOS uvádí premiéru nového představení po čtyřletém omlazení souboru. Přijďte podpořit mladé herce a zažít čerstvou divadelní tvorbu.",
+   "description": "Premiéra nového představení Divadelního souboru CHAOS se koná 20. února 2027.",
    "image": "https://divadlochaos.cz/wp-content/uploads/2026/11/plakat_nove_posily_CHAOS-scaled.jpg",
    "recurring": false,
    "categories": [
@@ -4502,11 +4502,12 @@
     "premiéra",
     "divadlo",
     "chaos",
+    "selskýpráh",
     "drama"
    ],
    "location": "Společenský dům U Pernických",
    "altTitles": [
-    "Selský práh",
+    "Selský práh – premiéra",
     "Chaos premiéra",
     "Premiéra Selského prahu"
    ]
