@@ -727,6 +727,31 @@
    }
   ]
  },
+ "ex-2abae9b4a6": {
+  "at": "2026-12-11T06:44:40.901Z",
+  "events": [
+   {
+    "title": "Divadelní scénky – CHAOSácký kabaret",
+    "date": "2026-03-07",
+    "endDate": "2026-03-08",
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": null,
+    "summary": "Divadelní scénky souboru CHAOS budou představeny ve Valašské Bystřici během víkendu 7. – 8. března 2026 jako součást CHAOSáckého kabaretu.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "kabaret",
+     "chaos",
+     "divadlo"
+    ],
+    "image": 1,
+    "quote": "Divadelní scénky budou ve Valašské Bystřici k vidění v sobotu 7. a neděli 8. března 2026"
+   }
+  ]
+ },
  "ex-2b19645e6e": {
   "at": "2026-11-21T06:02:03.715Z",
   "events": []
@@ -1118,6 +1143,31 @@
   "at": "2026-11-16T06:27:37.191Z",
   "events": []
  },
+ "ex-458aeadf06": {
+  "at": "2026-12-11T06:44:37.605Z",
+  "events": [
+   {
+    "title": "Selský práh – premiéra",
+    "date": "2027-02-20",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "Společenský dům U Pernických",
+    "organizer": "Divadelní soubor CHAOS",
+    "summary": "Divadelní soubor CHAOS uvádí valašské drama Selský práh v nové režii Iva Oravy. Premiéra se koná 20. února 2027 ve Společenském domě U Pernických.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "premiéra",
+     "selský práh"
+    ],
+    "image": 1,
+    "quote": "Premiéra: sobota 20. února 2027, Společenský dům U Pernických."
+   }
+  ]
+ },
  "ex-497c235aad": {
   "at": "2026-12-05T06:06:30.744Z",
   "events": []
@@ -1456,6 +1506,31 @@
     ],
     "image": 1,
     "quote": "Divadelní scénky budou ve Valašské Bystřici k vidění v sobotu 7. a neděli 8. března 2026"
+   }
+  ]
+ },
+ "ex-61f8aa4f31": {
+  "at": "2026-12-11T06:44:35.647Z",
+  "events": [
+   {
+    "title": "Premiéra nového představení",
+    "date": "2027-02-20",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Divadelní soubor CHAOS",
+    "summary": "Divadelní soubor CHAOS uvádí premiéru nového představení, která se koná 20. února 2027.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "premiéra",
+     "divadlo",
+     "chaos"
+    ],
+    "image": 1,
+    "quote": "PREMIÉRU 20. ÚNORA 2027"
    }
   ]
  },
@@ -2145,6 +2220,10 @@
    }
   ]
  },
+ "ex-9c2bdd6408": {
+  "at": "2026-12-11T06:44:38.089Z",
+  "events": []
+ },
  "ex-9c3dfc8069": {
   "at": "2026-11-23T06:13:50.917Z",
   "events": [
@@ -2196,6 +2275,10 @@
  },
  "ex-9ccbc4d10c": {
   "at": "2026-12-06T06:03:29.133Z",
+  "events": []
+ },
+ "ex-9e1f9461ae": {
+  "at": "2026-12-11T06:44:38.962Z",
   "events": []
  },
  "ex-a05d51670d": {
@@ -4058,6 +4141,10 @@
     "quote": "PREMIÉRU 20. ÚNORA 2027"
    }
   ]
+ },
+ "ex-f7e90a90e6": {
+  "at": "2026-12-11T06:44:41.610Z",
+  "events": []
  },
  "ex-f88582b3b3": {
   "at": "2026-11-14T07:44:02.322Z",
