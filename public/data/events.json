@@ -4157,6 +4157,31 @@
   },
   {
    "organizers": [
+    "farnost"
+   ],
+   "id": "farnost-c712a2c421",
+   "source": "farnost",
+   "sources": [
+    "farnost"
+   ],
+   "title": "Tříkrálová sbírka 2027 – Valašská Bystřice",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "allDay": true,
+   "url": "https://farnostvb.cz/akce/trikralova-sbirka-2027-valasska-bystrice/",
+   "description": "se v naší obci koná v pátek 8. ledna 2027.\n\nV 16.00 je pro koledníky mše svatá ve farním kostele, poté se jednotlivé skupinky s vedoucími rozejdou do vašich domovů.",
+   "image": "https://farnostvb.cz/wp-content/uploads/2026/12/trikralova_sbirka_2027_web-400x500.webp",
+   "recurring": false,
+   "categories": [
+    "cirkev",
+    "kultura"
+   ],
+   "tags": [
+    "tříkrálová sbírka"
+   ]
+  },
+  {
+   "organizers": [
     "sokol"
    ],
    "id": "pernicti-226adf8936",
@@ -4480,19 +4505,19 @@
    "organizers": [
     "chaos"
    ],
-   "id": "chaos-8145e59233",
+   "id": "chaos-cfcab1dca3",
    "source": "chaos",
    "sources": [
     "chaos",
     "pernicti",
     "zpravodaj"
    ],
-   "title": "Premiéra nového představení",
+   "title": "Premiéra divadelního představení CHAOS",
    "start": "2027-02-20",
    "end": "2027-02-20",
    "allDay": true,
    "url": "https://divadlochaos.cz/",
-   "description": "Divadelní soubor CHAOS uvádí valašské drama Selský práh v nové režii Iva Oravy. Premiéra se koná 20. února 2027 ve Společenském domě U Pernických.",
+   "description": "Premiéra valašského dramatu Selský práh v nové režii Iva Oravy. Hra se koná ve Společenském domě U Pernických a bude součástí Rožnovských slavností 2027.",
    "image": "https://divadlochaos.cz/wp-content/uploads/2026/11/plakat_nove_posily_CHAOS-scaled.jpg",
    "recurring": false,
    "categories": [
@@ -4501,13 +4526,12 @@
    "tags": [
     "premiéra",
     "divadlo",
-    "chaos",
-    "selský práh",
+    "selskýpráh",
     "drama"
    ],
    "location": "Společenský dům U Pernických",
    "altTitles": [
-    "Selský práh – premiéra",
+    "Selský práh",
     "Chaos premiéra",
     "Premiéra Selského prahu"
    ]
