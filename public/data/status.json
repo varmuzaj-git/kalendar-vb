@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:44:50.663Z",
+ "generatedAt": "2026-12-16T15:57:40.526Z",
  "sources": [
   {
    "id": "pernicti",
@@ -7,7 +7,7 @@
    "error": null,
    "count": 149,
    "excluded": 196,
-   "lastSuccess": "2026-12-15T06:44:10.409Z"
+   "lastSuccess": "2026-12-16T15:56:01.943Z"
   },
   {
    "id": "farnost",
@@ -15,7 +15,7 @@
    "error": null,
    "count": 21,
    "excluded": 0,
-   "lastSuccess": "2026-12-15T06:44:12.318Z"
+   "lastSuccess": "2026-12-16T15:56:04.356Z"
   },
   {
    "id": "chaos",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-15T06:44:20.877Z"
+   "lastSuccess": "2026-12-16T15:56:13.043Z"
   },
   {
    "id": "trojak",
@@ -31,15 +31,15 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-15T06:44:22.875Z"
+   "lastSuccess": "2026-12-16T15:56:15.726Z"
   },
   {
    "id": "zus",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "https://www.zusroznov.cz/wp-json/wp/v2/posts?per_page=50&page=1&categories=4&_fields=id,link,title,content: fetch failed",
    "count": 1,
-   "excluded": 0,
-   "lastSuccess": "2026-12-15T06:44:24.116Z"
+   "lastSuccess": "2026-12-15T06:44:24.116Z",
+   "failingSince": "2026-12-16T15:56:59.200Z"
   },
   {
    "id": "zpravodaj",
@@ -55,7 +55,7 @@
    "error": null,
    "count": 7,
    "excluded": 0,
-   "lastSuccess": "2026-12-15T06:44:37.214Z"
+   "lastSuccess": "2026-12-16T15:57:12.472Z"
   },
   {
    "id": "rucne",
@@ -63,7 +63,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-15T06:44:50.648Z"
+   "lastSuccess": "2026-12-16T15:57:40.517Z"
   },
   {
    "id": "svatky",
@@ -71,7 +71,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-15T06:44:50.651Z"
+   "lastSuccess": "2026-12-16T15:57:40.518Z"
   }
  ]
 }
