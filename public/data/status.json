@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-16T15:57:40.526Z",
+ "generatedAt": "2026-12-17T11:38:31.727Z",
  "sources": [
   {
    "id": "pernicti",
    "ok": true,
    "error": null,
-   "count": 149,
+   "count": 148,
    "excluded": 196,
-   "lastSuccess": "2026-12-16T15:56:01.943Z"
+   "lastSuccess": "2026-12-17T11:38:03.179Z"
   },
   {
    "id": "farnost",
    "ok": true,
    "error": null,
-   "count": 21,
+   "count": 22,
    "excluded": 0,
-   "lastSuccess": "2026-12-16T15:56:04.356Z"
+   "lastSuccess": "2026-12-17T11:38:04.815Z"
   },
   {
    "id": "chaos",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-16T15:56:13.043Z"
+   "lastSuccess": "2026-12-17T11:38:14.587Z"
   },
   {
    "id": "trojak",
@@ -31,20 +31,20 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-16T15:56:15.726Z"
+   "lastSuccess": "2026-12-17T11:38:16.344Z"
   },
   {
    "id": "zus",
-   "ok": false,
-   "error": "https://www.zusroznov.cz/wp-json/wp/v2/posts?per_page=50&page=1&categories=4&_fields=id,link,title,content: fetch failed",
+   "ok": true,
+   "error": null,
    "count": 1,
-   "lastSuccess": "2026-12-15T06:44:24.116Z",
-   "failingSince": "2026-12-16T15:56:59.200Z"
+   "excluded": 0,
+   "lastSuccess": "2026-12-17T11:38:18.148Z"
   },
   {
    "id": "zpravodaj",
    "ok": false,
-   "error": "https://www.valasskabystrice.cz/zpravodaj-obce/ds-1005/archiv=0: fetch failed",
+   "error": "na stránce archivu nejsou žádná vydání",
    "count": 39,
    "lastSuccess": "2026-11-14T15:11:47.477Z",
    "failingSince": "2026-11-15T05:58:40.128Z"
@@ -55,7 +55,7 @@
    "error": null,
    "count": 7,
    "excluded": 0,
-   "lastSuccess": "2026-12-16T15:57:12.472Z"
+   "lastSuccess": "2026-12-17T11:38:19.026Z"
   },
   {
    "id": "rucne",
@@ -63,7 +63,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-16T15:57:40.517Z"
+   "lastSuccess": "2026-12-17T11:38:31.710Z"
   },
   {
    "id": "svatky",
@@ -71,7 +71,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-16T15:57:40.518Z"
+   "lastSuccess": "2026-12-17T11:38:31.711Z"
   }
  ]
 }

@@ -3820,6 +3820,28 @@
    "organizers": [
     "farnost"
    ],
+   "id": "farnost-4edcff0937",
+   "source": "farnost",
+   "sources": [
+    "farnost"
+   ],
+   "title": "Chystání vánočních stromů a výzdoby v kostele",
+   "start": "2026-12-19T08:00",
+   "end": "2026-12-19T12:00",
+   "allDay": false,
+   "url": "https://farnostvb.cz/akce/chystani-vanocnich-stromu-a-vyzdoby-v-kostele/",
+   "recurring": false,
+   "categories": [
+    "cirkev"
+   ],
+   "tags": [
+    "Vánoce"
+   ]
+  },
+  {
+   "organizers": [
+    "farnost"
+   ],
    "id": "farnost-f4e63e6ff2",
    "source": "farnost",
    "sources": [
@@ -3998,26 +4020,6 @@
    "tags": [
     "Vánoce"
    ]
-  },
-  {
-   "organizers": [
-    "seniori"
-   ],
-   "id": "pernicti-0fd7b4d9f2",
-   "source": "pernicti",
-   "sources": [
-    "pernicti"
-   ],
-   "title": "Důchodci schůze / klubovna",
-   "start": "2026-12-25T09:30",
-   "end": "2026-12-25T11:00",
-   "allDay": false,
-   "location": "Společenský dům U Pernických",
-   "recurring": true,
-   "categories": [
-    "seniori"
-   ],
-   "tags": []
   },
   {
    "organizers": [],
@@ -4505,19 +4507,19 @@
    "organizers": [
     "chaos"
    ],
-   "id": "chaos-45dc96f147",
+   "id": "chaos-8145e59233",
    "source": "chaos",
    "sources": [
     "chaos",
     "pernicti",
     "zpravodaj"
    ],
-   "title": "Premiéra divadelního souboru CHAOS",
+   "title": "Premiéra nového představení",
    "start": "2027-02-20",
    "end": "2027-02-20",
    "allDay": true,
    "url": "https://divadlochaos.cz/",
-   "description": "Premiéra nového představení Divadelního souboru CHAOS se koná 20. února 2027. Další podrobnosti budou zveřejněny na Facebooku.",
+   "description": "Divadelní soubor CHAOS představí novou premiéru po čtyřech letech, která se koná 20. února 2027.",
    "image": "https://divadlochaos.cz/wp-content/uploads/2026/11/plakat_nove_posily_CHAOS-scaled.jpg",
    "recurring": false,
    "categories": [
@@ -4527,11 +4529,12 @@
     "premiéra",
     "divadlo",
     "chaos",
+    "selský práh",
     "drama"
    ],
    "location": "Společenský dům U Pernických",
    "altTitles": [
-    "Selský práh – premiéra",
+    "Selský práh",
     "Chaos premiéra",
     "Premiéra Selského prahu"
    ]
