@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:38:31.727Z",
+ "generatedAt": "2026-12-18T11:15:02.273Z",
  "sources": [
   {
    "id": "pernicti",
@@ -7,7 +7,7 @@
    "error": null,
    "count": 148,
    "excluded": 196,
-   "lastSuccess": "2026-12-17T11:38:03.179Z"
+   "lastSuccess": "2026-12-18T11:14:20.021Z"
   },
   {
    "id": "farnost",
@@ -15,7 +15,7 @@
    "error": null,
    "count": 22,
    "excluded": 0,
-   "lastSuccess": "2026-12-17T11:38:04.815Z"
+   "lastSuccess": "2026-12-18T11:14:23.969Z"
   },
   {
    "id": "chaos",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-17T11:38:14.587Z"
+   "lastSuccess": "2026-12-18T11:14:33.307Z"
   },
   {
    "id": "trojak",
@@ -31,7 +31,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-17T11:38:16.344Z"
+   "lastSuccess": "2026-12-18T11:14:35.073Z"
   },
   {
    "id": "zus",
@@ -39,7 +39,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-17T11:38:18.148Z"
+   "lastSuccess": "2026-12-18T11:14:48.766Z"
   },
   {
    "id": "zpravodaj",
@@ -55,7 +55,7 @@
    "error": null,
    "count": 7,
    "excluded": 0,
-   "lastSuccess": "2026-12-17T11:38:19.026Z"
+   "lastSuccess": "2026-12-18T11:14:49.460Z"
   },
   {
    "id": "rucne",
@@ -63,7 +63,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-17T11:38:31.710Z"
+   "lastSuccess": "2026-12-18T11:15:02.259Z"
   },
   {
    "id": "svatky",
@@ -71,7 +71,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-17T11:38:31.711Z"
+   "lastSuccess": "2026-12-18T11:15:02.262Z"
   }
  ]
 }
