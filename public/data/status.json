@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T10:46:53.703Z",
+ "generatedAt": "2026-12-21T12:54:42.820Z",
  "sources": [
   {
    "id": "pernicti",
@@ -7,15 +7,15 @@
    "error": null,
    "count": 148,
    "excluded": 196,
-   "lastSuccess": "2026-12-20T10:45:59.256Z"
+   "lastSuccess": "2026-12-21T12:54:28.209Z"
   },
   {
    "id": "farnost",
-   "ok": false,
-   "error": "https://farnostvb.cz/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-07-01%2000:00:00&status=publish: HTTP 503",
-   "count": 22,
-   "lastSuccess": "2026-12-19T10:42:27.206Z",
-   "failingSince": "2026-12-20T10:46:13.542Z"
+   "ok": true,
+   "error": null,
+   "count": 23,
+   "excluded": 0,
+   "lastSuccess": "2026-12-21T12:54:30.020Z"
   },
   {
    "id": "chaos",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-20T10:46:21.706Z"
+   "lastSuccess": "2026-12-21T12:54:37.157Z"
   },
   {
    "id": "trojak",
@@ -31,7 +31,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-20T10:46:23.617Z"
+   "lastSuccess": "2026-12-21T12:54:39.151Z"
   },
   {
    "id": "zus",
@@ -39,7 +39,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-20T10:46:25.531Z"
+   "lastSuccess": "2026-12-21T12:54:41.041Z"
   },
   {
    "id": "zpravodaj",
@@ -55,7 +55,7 @@
    "error": null,
    "count": 7,
    "excluded": 0,
-   "lastSuccess": "2026-12-20T10:46:26.402Z"
+   "lastSuccess": "2026-12-21T12:54:41.739Z"
   },
   {
    "id": "rucne",
@@ -63,7 +63,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-20T10:46:53.688Z"
+   "lastSuccess": "2026-12-21T12:54:42.801Z"
   },
   {
    "id": "svatky",
@@ -71,7 +71,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-20T10:46:53.691Z"
+   "lastSuccess": "2026-12-21T12:54:42.804Z"
   }
  ]
 }
