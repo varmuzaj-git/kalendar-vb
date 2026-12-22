@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:54:42.820Z",
+ "generatedAt": "2026-12-22T12:37:49.504Z",
  "sources": [
   {
    "id": "pernicti",
@@ -7,7 +7,7 @@
    "error": null,
    "count": 148,
    "excluded": 196,
-   "lastSuccess": "2026-12-21T12:54:28.209Z"
+   "lastSuccess": "2026-12-22T12:37:23.042Z"
   },
   {
    "id": "farnost",
@@ -15,7 +15,7 @@
    "error": null,
    "count": 23,
    "excluded": 0,
-   "lastSuccess": "2026-12-21T12:54:30.020Z"
+   "lastSuccess": "2026-12-22T12:37:24.954Z"
   },
   {
    "id": "chaos",
@@ -23,7 +23,7 @@
    "error": null,
    "count": 2,
    "excluded": 0,
-   "lastSuccess": "2026-12-21T12:54:37.157Z"
+   "lastSuccess": "2026-12-22T12:37:31.541Z"
   },
   {
    "id": "trojak",
@@ -31,7 +31,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-21T12:54:39.151Z"
+   "lastSuccess": "2026-12-22T12:37:33.299Z"
   },
   {
    "id": "zus",
@@ -39,12 +39,12 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-21T12:54:41.041Z"
+   "lastSuccess": "2026-12-22T12:37:35.247Z"
   },
   {
    "id": "zpravodaj",
    "ok": false,
-   "error": "na stránce archivu nejsou žádná vydání",
+   "error": "https://www.valasskabystrice.cz/zpravodaj-obce/ds-1005/archiv=0: fetch failed",
    "count": 39,
    "lastSuccess": "2026-11-14T15:11:47.477Z",
    "failingSince": "2026-11-15T05:58:40.128Z"
@@ -55,7 +55,7 @@
    "error": null,
    "count": 7,
    "excluded": 0,
-   "lastSuccess": "2026-12-21T12:54:41.739Z"
+   "lastSuccess": "2026-12-22T12:37:48.286Z"
   },
   {
    "id": "rucne",
@@ -63,7 +63,7 @@
    "error": null,
    "count": 1,
    "excluded": 0,
-   "lastSuccess": "2026-12-21T12:54:42.801Z"
+   "lastSuccess": "2026-12-22T12:37:49.485Z"
   },
   {
    "id": "svatky",
@@ -71,7 +71,7 @@
    "error": null,
    "count": 39,
    "excluded": 0,
-   "lastSuccess": "2026-12-21T12:54:42.804Z"
+   "lastSuccess": "2026-12-22T12:37:49.488Z"
   }
  ]
 }
