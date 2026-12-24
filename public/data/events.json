@@ -4533,19 +4533,19 @@
    "organizers": [
     "chaos"
    ],
-   "id": "chaos-8145e59233",
+   "id": "chaos-45dc96f147",
    "source": "chaos",
    "sources": [
     "chaos",
     "pernicti",
     "zpravodaj"
    ],
-   "title": "Premiéra nového představení",
+   "title": "Premiéra divadelního souboru CHAOS",
    "start": "2027-02-20",
    "end": "2027-02-20",
    "allDay": true,
    "url": "https://divadlochaos.cz/",
-   "description": "Divadelní soubor CHAOS představí premiéru po čtyřech letech omlazení souboru a zvýšení průměrného věku na přes dvacet let.",
+   "description": "Premiéra divadelního dramatu Selský práh v nové režii Iva Oravy. Hra se odehrává v Společenském domě U Pernických ve Valašské Bystřici.",
    "image": "https://divadlochaos.cz/wp-content/uploads/2026/11/plakat_nove_posily_CHAOS-scaled.jpg",
    "recurring": false,
    "categories": [
@@ -4560,7 +4560,7 @@
    ],
    "location": "Společenský dům U Pernických",
    "altTitles": [
-    "Selský práh",
+    "Selský práh – premiéra",
     "Chaos premiéra",
     "Premiéra Selského prahu"
    ]
