@@ -1031,6 +1031,31 @@
    }
   ]
  },
+ "ex-2a9dbf3c4b": {
+  "at": "2026-12-26T11:38:32.587Z",
+  "events": [
+   {
+    "title": "Divadelní scénky – CHAOSácký kabaret",
+    "date": "2026-03-07",
+    "endDate": "2026-03-08",
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Divadelní soubor CHAOS",
+    "summary": "Divadelní scénky budou ve Valašské Bystřici v sobotu 7. a neděli 8. března 2026 v rámci CHAOSáckého kabaretu.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "kabaret",
+     "40let",
+     "chaos"
+    ],
+    "image": 1,
+    "quote": "Divadelní scénky budou ve Valašské Bystřici k vidění v sobotu 7. a neděli 8. března 2026"
+   }
+  ]
+ },
  "ex-2abae9b4a6": {
   "at": "2026-12-11T06:44:40.901Z",
   "events": [
@@ -1097,6 +1122,31 @@
     "location": null,
     "organizer": "Divadelní soubor CHAOS",
     "summary": "Divadelní soubor CHAOS uvede premiéru nového představení po čtyřech letech omlazení souboru.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "premiéra",
+     "divadlo",
+     "chaos"
+    ],
+    "image": 1,
+    "quote": "PREMIÉRU 20. ÚNORA 2027"
+   }
+  ]
+ },
+ "ex-2f8b835628": {
+  "at": "2026-12-26T11:38:29.836Z",
+  "events": [
+   {
+    "title": "Premiéra nového představení",
+    "date": "2027-02-20",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": null,
+    "organizer": "Divadelní soubor CHAOS",
+    "summary": "Premiéra nového divadelního představení souboru CHAOS se koná 20. února 2027.",
     "categories": [
      "kultura"
     ],
@@ -3176,6 +3226,31 @@
   "at": "2026-12-11T06:44:38.962Z",
   "events": []
  },
+ "ex-9f43c6bc6e": {
+  "at": "2026-12-26T11:38:30.539Z",
+  "events": [
+   {
+    "title": "Selský práh – premiéra",
+    "date": "2027-02-20",
+    "endDate": null,
+    "time": null,
+    "endTime": null,
+    "location": "Společenský dům U Pernických",
+    "organizer": "Divadelní soubor CHAOS",
+    "summary": "Divadelní soubor CHAOS uvádí nové zpracování valašského dramatu Selský práh v premiéře v Společenském domě U Pernických.",
+    "categories": [
+     "kultura"
+    ],
+    "tags": [
+     "divadlo",
+     "premiéra",
+     "selský práh"
+    ],
+    "image": 1,
+    "quote": "Premiéra: sobota 20. února 2027, Společenský dům U Pernických."
+   }
+  ]
+ },
  "ex-a05d51670d": {
   "at": "2026-12-03T07:31:09.911Z",
   "events": []
@@ -4249,6 +4324,10 @@
    }
   ]
  },
+ "ex-ccd8d467b8": {
+  "at": "2026-12-26T11:38:31.341Z",
+  "events": []
+ },
  "ex-cfddac92c3": {
   "at": "2026-12-04T06:08:12.782Z",
   "events": [
@@ -4716,6 +4795,10 @@
     "quote": "Divadelní scénky budou ve Valašské Bystřici k vidění v sobotu 7. a neděli 8. března 2026"
    }
   ]
+ },
+ "ex-d96b2f613d": {
+  "at": "2026-12-26T11:38:30.806Z",
+  "events": []
  },
  "ex-d9f49c79c4": {
   "at": "2026-12-20T10:46:18.103Z",
@@ -5477,6 +5560,10 @@
  },
  "ex-fe70e6ae3d": {
   "at": "2026-11-26T06:04:56.271Z",
+  "events": []
+ },
+ "ex-feae6a9af2": {
+  "at": "2026-12-26T11:38:32.892Z",
   "events": []
  },
  "ex-feb77d196d": {
